@@ -1,0 +1,12 @@
+# PlatformIO
+.pio/
+.vscode/
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Control panel: your personal copy of the settings (copy config.json -> config.local.json)
+ControlPanel/config.local.json
+# OS
+.DS_Store
+Thumbs.db
